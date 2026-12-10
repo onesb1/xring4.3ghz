@@ -1,0 +1,6 @@
+id=freq_unlock
+name=CPU 频率解锁 v15
+version=v15
+versionCode=15
+author=lead
+description=开机自动扩展 cpufreq 频率表：超大核 4.3GHz / 中核 3.9GHz / 能效核 2.5GHz / 小核 2.4GHz（含过渡档）。仅改运行时表，不改分区；禁用模块并重启即回退。
